@@ -1,0 +1,79 @@
+repo,screened_workflow,screened_runs_capped,selected,workflow_used,language,decision
+pandas-dev/pandas,Code Checks,5000,0,,,not selected (purposive choice; individual reason not recorded)
+scikit-learn/scikit-learn,Unit tests,3928,0,,,not selected (purposive choice; individual reason not recorded)
+numpy/numpy,Linux tests,4179,1,Linux tests,Python,analysed
+matplotlib/matplotlib,Tests,3498,1,Tests,Python,analysed
+pydantic/pydantic,CI,2994,1,CI,Python,analysed
+fastapi/fastapi,Test,3451,1,Test,Python,analysed
+encode/httpx,Test Suite,272,0,,,not selected (purposive choice; individual reason not recorded)
+psf/black,lint and format,1802,0,,,not selected (purposive choice; individual reason not recorded)
+pytest-dev/pytest,test,3169,1,test,Python,analysed
+python/mypy,Tests,3635,1,Tests,Python,analysed
+astral-sh/ruff,CI,5000,1,CI,Rust,analysed
+astral-sh/uv,CI,5000,0,,,not selected (purposive choice; individual reason not recorded)
+sqlalchemy/sqlalchemy,Run tests,830,0,,,not selected (purposive choice; individual reason not recorded)
+celery/celery,Celery,2911,1,Celery,Python,analysed
+apache/airflow,Tests,3857,0,,,not selected (purposive choice; individual reason not recorded)
+huggingface/transformers,PR CI,3850,0,,,not selected (purposive choice; individual reason not recorded)
+pytorch/vision,Build Windows Wheels,1663,0,,,not selected (purposive choice; individual reason not recorded)
+streamlit/streamlit,Playwright E2E Tests,5000,0,,,not selected (purposive choice; individual reason not recorded)
+gradio-app/gradio,js,3392,0,,,not selected (purposive choice; individual reason not recorded)
+home-assistant/core,CI,5000,0,,,not selected (purposive choice; individual reason not recorded)
+scrapy/scrapy,codspeed,1335,0,,,not selected (purposive choice; individual reason not recorded)
+sphinx-doc/sphinx,Lint source code,1889,0,,,not selected (purposive choice; individual reason not recorded)
+vitejs/vite,CI,4083,1,CI,TypeScript,analysed
+vercel/next.js,Generate Stats,5000,0,,,not selected (purposive choice; individual reason not recorded)
+prettier/prettier,Lint,4134,0,,,not selected (purposive choice; individual reason not recorded)
+eslint/eslint,Types Integration CI,3117,0,,,not selected (purposive choice; individual reason not recorded)
+microsoft/TypeScript,CI,2965,0,,,not selected (purposive choice; individual reason not recorded)
+facebook/react,(Runtime) Build and Test,3473,0,,,not selected (purposive choice; individual reason not recorded)
+vuejs/core,ci,4021,1,ci,TypeScript,analysed
+sveltejs/svelte,CI,3402,1,CI,JavaScript,analysed
+nodejs/node,Linters,5000,0,,,not selected (purposive choice; individual reason not recorded)
+denoland/deno,ci,4462,0,,,not selected (purposive choice; individual reason not recorded)
+oven-sh/bun,source-lints,4112,0,,,not selected (purposive choice; individual reason not recorded)
+webpack/webpack,Github Actions,3253,1,Github Actions,JavaScript,analysed
+jestjs/jest,Node CI,2094,0,,,not selected (purposive choice; individual reason not recorded)
+vitest-dev/vitest,CI,3856,1,CI,TypeScript,excluded after data inspection: default-branch failure rate above 0.5
+microsoft/playwright,infra,5000,0,,,not selected (purposive choice; individual reason not recorded)
+storybookjs/storybook,nx,3237,0,,,not selected (purposive choice; individual reason not recorded)
+mui/material-ui,CI Check,4888,0,,,not selected (purposive choice; individual reason not recorded)
+angular/angular,CI (push),2506,0,,,not selected (purposive choice; individual reason not recorded)
+grafana/grafana,golangci-lint,5000,0,,,not selected (purposive choice; individual reason not recorded)
+prometheus/prometheus,CI,5000,1,CI,Go,analysed
+kubernetes/kubectl,,0,0,,,no push/pull-request GitHub Actions runs found
+hashicorp/terraform,Quick Checks,5000,0,,,not selected (purposive choice; individual reason not recorded)
+containerd/containerd,CI,2567,1,CI,Go,analysed
+golang/tools,,0,0,,,no push/pull-request GitHub Actions runs found
+gin-gonic/gin,Run Tests,1026,0,,,not selected (purposive choice; individual reason not recorded)
+gohugoio/hugo,Test,2894,1,Test,Go,analysed
+traefik/traefik,Test Integration,2806,1,Test Integration,Go,analysed
+minio/minio,VulnCheck,117,0,,,not selected (purposive choice; individual reason not recorded)
+cli/cli,Unit and Integration Tests,2750,1,Unit and Integration Tests,Go,analysed
+etcd-io/etcd,Bump devcontainer version,1322,0,,,not selected (purposive choice; individual reason not recorded)
+tokio-rs/tokio,CI,3035,1,CI,Rust,analysed
+rust-lang/rust-analyzer,Coverage,4464,0,,,not selected (purposive choice; individual reason not recorded)
+BurntSushi/ripgrep,ci,465,0,,,not selected (purposive choice; individual reason not recorded)
+sharkdp/bat,CICD,1563,1,CICD,Rust,analysed
+nushell/nushell,continuous-integration,3867,1,continuous-integration,Rust,analysed
+bevyengine/bevy,Example Run,4832,0,,,not selected (purposive choice; individual reason not recorded)
+tauri-apps/tauri,test core,3126,1,test core,Rust,analysed
+alacritty/alacritty,CI,350,0,,,not selected (purposive choice; individual reason not recorded)
+helix-editor/helix,Build,3152,1,Build,Rust,analysed
+square/okhttp,build,2034,1,build,Kotlin,excluded after data inspection: default-branch failure rate above 0.5
+google/guava,CI,1823,1,CI,Java,analysed
+junit-team/junit5,Reproducible build,2438,0,,,not selected (purposive choice; individual reason not recorded)
+spring-projects/spring-boot,CI,2500,0,,,not selected (purposive choice; individual reason not recorded)
+apache/kafka,CI,5000,1,CI,Java,analysed
+elastic/elasticsearch,Validate Gradle Wrapper,2500,0,,,not selected (purposive choice; individual reason not recorded)
+keycloak/keycloak,Keycloak Operator CI,3518,0,,,not selected (purposive choice; individual reason not recorded)
+quarkusio/quarkus,Quarkus CI,4289,0,,,not selected (purposive choice; individual reason not recorded)
+netty/netty,Build PR,2500,0,,,not selected (purposive choice; individual reason not recorded)
+rails/rails,rails-new-docker,4970,0,,,not selected (purposive choice; individual reason not recorded)
+discourse/discourse,Tests,5000,0,,,not selected (purposive choice; individual reason not recorded)
+rubocop/rubocop,Linting,3190,0,,,not selected (purposive choice; individual reason not recorded)
+laravel/framework,static analysis,4897,0,,,not selected (purposive choice; individual reason not recorded)
+symfony/symfony,Integration,5000,0,,,not selected (purposive choice; individual reason not recorded)
+dotnet/aspnetcore,Markdownlint,2500,0,,,not selected (purposive choice; individual reason not recorded)
+godotengine/godot,🔗 GHA,3306,0,,,not selected (purposive choice; individual reason not recorded)
+neovim/neovim,test,5000,0,,,not selected (purposive choice; individual reason not recorded)

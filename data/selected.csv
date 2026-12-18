@@ -1,0 +1,27 @@
+repo,workflow_id,workflow,language
+pydantic/pydantic,52902,CI,Python
+fastapi/fastapi,1929523,Test,Python
+python/mypy,435030,Tests,Python
+pytest-dev/pytest,22158026,test,Python
+matplotlib/matplotlib,3884638,Tests,Python
+celery/celery,4271628,Celery,Python
+numpy/numpy,66948014,Linux tests,Python
+astral-sh/ruff,32130301,CI,Rust
+tokio-rs/tokio,1972898,CI,Rust
+nushell/nushell,7519865,continuous-integration,Rust
+helix-editor/helix,8953228,Build,Rust
+tauri-apps/tauri,1882451,test core,Rust
+sharkdp/bat,1455323,CICD,Rust
+vitejs/vite,6990137,CI,TypeScript
+vuejs/core,8857134,ci,TypeScript
+vitest-dev/vitest,22262042,CI,TypeScript
+sveltejs/svelte,14783,CI,JavaScript
+webpack/webpack,5647726,Github Actions,JavaScript
+prometheus/prometheus,34174364,CI,Go
+gohugoio/hugo,4562171,Test,Go
+cli/cli,25016,Unit and Integration Tests,Go
+containerd/containerd,962330,CI,Go
+traefik/traefik,81347197,Test Integration,Go
+square/okhttp,1074167,build,Kotlin
+google/guava,6794244,CI,Java
+apache/kafka,113331030,CI,Java
